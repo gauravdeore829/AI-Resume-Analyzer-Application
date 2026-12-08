@@ -1,0 +1,192 @@
+[
+  {
+    "job_id": "job-001",
+    "title": "Senior Full-Stack Engineer",
+    "company": "Apex Cloud Systems",
+    "location": "San Francisco, CA (Remote)",
+    "experience_level": "Senior (5+ yrs)",
+    "salary_range": "$140,000 - $180,000",
+    "job_type": "Full-Time",
+    "department": "Core Platform",
+    "description": "We are seeking a Senior Full-Stack Engineer to architect and scale our cloud-native enterprise application. You will lead the frontend architecture with React and TypeScript and build resilient REST and GraphQL APIs with Python FastAPI and PostgreSQL. You will collaborate closely with product managers, design system engineers, and DevOps to ship high-performing features.",
+    "required_skills": ["React", "TypeScript", "Python", "FastAPI", "PostgreSQL", "Docker", "REST API", "Git", "Tailwind CSS"],
+    "preferred_skills": ["GraphQL", "AWS", "Redis", "CI/CD", "Kubernetes", "Microservices"],
+    "responsibilities": [
+      "Architect and implement reusable, accessible React UI components and state management",
+      "Design high-throughput asynchronous RESTful backend microservices in Python",
+      "Optimize SQL database queries, indexing, and data models in PostgreSQL",
+      "Mentor junior and mid-level engineers and conduct code reviews"
+    ]
+  },
+  {
+    "job_id": "job-002",
+    "title": "AI / Machine Learning Engineer",
+    "company": "Cognitive Scale AI",
+    "location": "New York, NY (Hybrid)",
+    "experience_level": "Mid-Senior (3-6 yrs)",
+    "salary_range": "$150,000 - $195,000",
+    "job_type": "Full-Time",
+    "department": "Applied AI Research",
+    "description": "Join our Applied AI team to develop and deploy cutting-edge Natural Language Processing and generative AI pipelines into production. You will fine-tune Transformer models, build semantic search systems using vector databases, and integrate LLM agents into enterprise workflows.",
+    "required_skills": ["Python", "PyTorch", "NLP", "Transformers", "Scikit-Learn", "FastAPI", "Vector Databases", "Git"],
+    "preferred_skills": ["HuggingFace", "LangChain", "Docker", "MLflow", "AWS SageMaker", "ONNX", "Deep Learning"],
+    "responsibilities": [
+      "Develop custom NLP embeddings and similarity algorithms using Sentence-Transformers",
+      "Deploy scalable ML inference microservices with FastAPI and Triton/Docker",
+      "Perform model evaluation, hyperparameter tuning, and latency optimization",
+      "Integrate vector search indexes (Milvus, Pinecone, or FAISS) for RAG applications"
+    ]
+  },
+  {
+    "job_id": "job-003",
+    "title": "DevOps & Cloud Infrastructure Architect",
+    "company": "Stratosphere Networks",
+    "location": "Austin, TX (Remote)",
+    "experience_level": "Senior (5+ yrs)",
+    "salary_range": "$145,000 - $185,000",
+    "job_type": "Full-Time",
+    "department": "Infrastructure & Reliability",
+    "description": "We are looking for a DevOps Engineer to drive our multi-region Kubernetes deployments, Infrastructure as Code (IaC), and continuous delivery pipelines on AWS. You will enforce security, observability, zero-downtime deployments, and cloud cost efficiency.",
+    "required_skills": ["AWS", "Kubernetes", "Docker", "Terraform", "CI/CD", "Linux", "Git", "Bash", "Prometheus"],
+    "preferred_skills": ["Helm", "Grafana", "Python", "Go", "ArgoCD", "Security Hardening"],
+    "responsibilities": [
+      "Design and maintain production EKS clusters and automated scaling policies",
+      "Automate infrastructure provisioning across staging and production using Terraform",
+      "Build reliable GitHub Actions and GitLab CI/CD pipelines",
+      "Implement comprehensive monitoring, alerting, and log aggregation"
+    ]
+  },
+  {
+    "job_id": "job-004",
+    "title": "Frontend React Engineer",
+    "company": "Vivid Interface Labs",
+    "location": "Seattle, WA (Remote)",
+    "experience_level": "Mid-Level (2-4 yrs)",
+    "salary_range": "$105,000 - $135,000",
+    "job_type": "Full-Time",
+    "department": "User Experience",
+    "description": "Looking for a passionate Frontend Developer who cares deeply about typography, responsive design, performance, and accessible web experiences. You will build user-facing analytics dashboards, real-time charts, and interactive canvas components.",
+    "required_skills": ["React", "JavaScript", "TypeScript", "Tailwind CSS", "HTML5", "CSS3", "REST API", "Git"],
+    "preferred_skills": ["Next.js", "Redux", "Zustand", "Recharts", "Framer Motion", "Jest", "Vite"],
+    "responsibilities": [
+      "Translate Figma design mockups into pixel-perfect, accessible React components",
+      "Optimize frontend bundle sizes, Core Web Vitals, and rendering performance",
+      "Integrate RESTful and WebSocket backend services with robust error handling",
+      "Write automated unit and integration tests with Vitest / Jest"
+    ]
+  },
+  {
+    "job_id": "job-005",
+    "title": "Backend Python / Go Engineer",
+    "company": "Kestrel Data Systems",
+    "location": "Chicago, IL (Hybrid)",
+    "experience_level": "Mid-Senior (3-5 yrs)",
+    "salary_range": "$125,000 - $160,000",
+    "job_type": "Full-Time",
+    "department": "Platform Services",
+    "description": "Develop high-reliability backend services and event-driven data streaming pipelines. You will design clean database schemas, write efficient ORM/SQL queries, and build resilient distributed microservices.",
+    "required_skills": ["Python", "FastAPI", "Django", "PostgreSQL", "Redis", "Docker", "REST API", "Git"],
+    "preferred_skills": ["Go", "Kafka", "Celery", "gRPC", "Elasticsearch", "SQLAlchemy"],
+    "responsibilities": [
+      "Build asynchronous REST APIs and event workers handling millions of daily events",
+      "Design and maintain relational database schemas, migrations, and caching layers",
+      "Ensure 99.9% uptime with rigorous unit testing, logging, and error tracking",
+      "Collaborate with mobile and frontend teams on API contracts"
+    ]
+  },
+  {
+    "job_id": "job-006",
+    "title": "Data Engineer / Analytics Specialist",
+    "company": "QuantPulse Analytics",
+    "location": "Boston, MA (Remote)",
+    "experience_level": "Mid-Level (3-5 yrs)",
+    "salary_range": "$120,000 - $155,000",
+    "job_type": "Full-Time",
+    "department": "Data Engineering",
+    "description": "Construct robust ETL/ELT pipelines, manage cloud data warehouses, and transform raw multi-source business data into clean analytics schemas. You will work closely with BI analysts and machine learning engineers.",
+    "required_skills": ["Python", "SQL", "Pandas", "PostgreSQL", "ETL", "Docker", "Git", "Airflow"],
+    "preferred_skills": ["Snowflake", "dbt", "Spark", "AWS", "BigQuery", "Data Modeling"],
+    "responsibilities": [
+      "Design and maintain scheduled Apache Airflow DAGs for automated data ingestion",
+      "Optimize SQL query performance and data warehouse table partitions",
+      "Validate data quality and integrity across multi-stage transformation layers",
+      "Support ML feature stores and business reporting dashboards"
+    ]
+  },
+  {
+    "job_id": "job-007",
+    "title": "Mobile Application Developer (React Native / iOS)",
+    "company": "Nimbus Mobility",
+    "location": "Los Angeles, CA (Remote)",
+    "experience_level": "Mid-Level (2-5 yrs)",
+    "salary_range": "$115,000 - $145,000",
+    "job_type": "Full-Time",
+    "department": "Mobile Engineering",
+    "description": "Build smooth cross-platform mobile apps for iOS and Android using React Native and TypeScript. Integrate offline storage, push notifications, native bridge modules, and hardware camera/GPS APIs.",
+    "required_skills": ["React Native", "TypeScript", "JavaScript", "Redux", "REST API", "Git", "Mobile UI"],
+    "preferred_skills": ["iOS", "Android", "GraphQL", "Firebase", "App Store Deployment", "Tailwind CSS"],
+    "responsibilities": [
+      "Develop performant mobile UI screens and navigation flows in React Native",
+      "Publish updates to Apple App Store and Google Play Store",
+      "Integrate secure biometric authentication and background location tracking",
+      "Optimize memory usage and startup time across diverse mobile devices"
+    ]
+  },
+  {
+    "job_id": "job-008",
+    "title": "Cybersecurity & Cloud Security Engineer",
+    "company": "Fortress Shield Security",
+    "location": "Washington, DC (Hybrid)",
+    "experience_level": "Senior (4-7 yrs)",
+    "salary_range": "$140,000 - $175,000",
+    "job_type": "Full-Time",
+    "department": "Information Security",
+    "description": "Protect cloud infrastructure, verify SOC2 / ISO compliance, perform vulnerability assessments, and embed security controls directly into DevSecOps CI/CD pipelines.",
+    "required_skills": ["Cybersecurity", "AWS", "Linux", "Python", "Docker", "Networking", "Git", "Identity & Access Management"],
+    "preferred_skills": ["SIEM", "Penetration Testing", "Kubernetes Security", "Terraform", "OWASP", "Zero Trust"],
+    "responsibilities": [
+      "Audit cloud environments against CIS benchmarks and automated security policies",
+      "Conduct static and dynamic code analysis (SAST/DAST) in CI/CD workflows",
+      "Investigate security incidents, triage vulnerability reports, and guide remediation",
+      "Manage OAuth2, SSO, and fine-grained role-based access control (RBAC)"
+    ]
+  },
+  {
+    "job_id": "job-009",
+    "title": "Software Engineer - Product & Growth",
+    "company": "NextGen SaaS",
+    "location": "San Francisco, CA (Remote)",
+    "experience_level": "Early to Mid-Level (1-3 yrs)",
+    "salary_range": "$95,000 - $125,000",
+    "job_type": "Full-Time",
+    "department": "Product Engineering",
+    "description": "Rapidly iterate on customer onboarding, referral loops, feature experimentation, and billing integration. High-velocity team working across React, Node.js/Python, and analytics tools.",
+    "required_skills": ["JavaScript", "React", "Python", "SQL", "HTML5", "CSS3", "Git", "REST API"],
+    "preferred_skills": ["TypeScript", "FastAPI", "Stripe API", "PostgreSQL", "Tailwind CSS", "A/B Testing"],
+    "responsibilities": [
+      "Ship customer-facing features and A/B test variations to drive product adoption",
+      "Integrate Stripe billing workflows and subscription analytics",
+      "Improve conversion funnels and user onboarding satisfaction",
+      "Collaborate in agile 2-week sprints with design and product leads"
+    ]
+  },
+  {
+    "job_id": "job-010",
+    "title": "Lead Machine Learning Solutions Architect",
+    "company": "Hyperion Intelligence",
+    "location": "New York, NY (Hybrid)",
+    "experience_level": "Lead / Staff (7+ yrs)",
+    "salary_range": "$180,000 - $230,000",
+    "job_type": "Full-Time",
+    "department": "AI Architecture",
+    "description": "Provide strategic technical leadership on end-to-end enterprise AI architectures. Guide teams on LLM fine-tuning, retrieval architectures, distributed model training, and low-latency cloud deployments.",
+    "required_skills": ["Python", "PyTorch", "NLP", "Machine Learning", "System Design", "AWS", "Docker", "Kubernetes"],
+    "preferred_skills": ["Deep Learning", "Transformers", "Distributed Systems", "MLOps", "MLflow", "FastAPI"],
+    "responsibilities": [
+      "Set architectural standards for enterprise machine learning pipelines",
+      "Evaluate trade-offs between open-source Foundation Models and proprietary APIs",
+      "Partner with executive stakeholders to align AI initiatives with business ROI",
+      "Mentor senior engineering talent across distributed cross-functional teams"
+    ]
+  }
+]
